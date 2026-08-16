@@ -1,12 +1,3 @@
-{
-    "mcpServers": {
-        "ddg-search": {
-            "command": "uvx",
-            "args": ["duckduckgo-mcp-server"]
-        }
-    }
-}
-
 from langchain_mcp_adapters.client import MultiServerMCPClient
 import asyncio
 import os
